@@ -1,0 +1,11 @@
+{
+  "settings": {"number_of_shards": 1, "number_of_replicas": 0},
+  "mappings": {"dynamic": "strict", "properties": {
+    "@timestamp": {"type": "date"},
+    "event_id": {"type": "keyword"},
+    "node": {"type": "keyword"},
+    "status": {"type": "keyword"},
+    "latency_ms": {"type": "float"},
+    "packet_loss_pct": {"type": "float"}
+  }}
+}
